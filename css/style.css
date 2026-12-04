@@ -17,7 +17,7 @@
 .hover-screen {
   position: absolute;
   inset: 0; 
-  background-color: #7a7a7a;
+  background-color: #dcdada;
   display: flex;
   flex-direction: column;
   justify-content: center;
