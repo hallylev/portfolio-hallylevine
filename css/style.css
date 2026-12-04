@@ -1,4 +1,13 @@
 
+body{ 
+  background-image: linear-gradient(to bottom, #f9e2f2, rgb(250, 163, 204));
+}
+
+
+
+
+
+
 /* watched this to figure out how to do the below code - https://www.youtube.com/watch?v=tF3RE5CGt9U&t=32s */
 .screen-container {
   position: relative;
@@ -36,4 +45,19 @@
 
 .screen-container:hover .hover-screen {
   opacity: .9;
+}
+
+/* used inspect element on Lightbox3 and copied the code it had */
+.mixed-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px; 
+}
+
+.landscape{
+  width:200px; 
+}
+
+.portrait{
+  width: 100px
 }

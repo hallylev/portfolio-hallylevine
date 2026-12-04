@@ -7,6 +7,9 @@
     <meta name="description" content="Learn about Hally Levine!">
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="dist/lightbox3.css">
+
+
 
 </head>
 <body>
@@ -25,19 +28,51 @@
     <h1>Hally Levine's Portfolio</h1>
   </header>
     <main id="main" tabindex="-1">
-<section>
 
+    <section class="mixed-gallery">
 
-</section>
+    <a href="images/IMG_1007.jpg" data-lightbox="gallery" data-caption="Self portrait made with colored pencil and watercolor" >
+    <img class="landscape" src="images/IMG_1007.jpg" alt="Self portrait made with colored pencil and watercolor">
+    </a>
+    <a href="images/IMG_1008.jpg" data-lightbox="gallery" data-caption="Tent made with oil pastel" >
+  <img class="landscape" src="images/IMG_1008.jpg" alt="Tent made with oil pastel">
+    </a>
+    <a href="images/IMG_1009.jpg" data-lightbox="gallery" data-caption="Still life made with oil pastel" >
+  <img class="portrait" src="images/IMG_1009.jpg" alt="Still life made with oil pastel">
+    </a>
+    <a href="images/IMG_1010.jpg" data-lightbox="gallery" data-caption="Collage of my synchronized skating experience made with charcoal">
+  <img class="landscape" src="images/IMG_1010.jpg" alt="Collage of my synchronized skating experience made with charcoal">
+    </a>
+    <a href="images/IMG_1011.jpg" data-lightbox="gallery" data-caption="Bottle made with oil pastel">
+  <img class="portrait" src="images/IMG_1011.jpg" alt="Bottle made with oil pastel">
+    </a>
+    <a href="images/IMG_1012.jpg" data-lightbox="gallery" data-caption="Sketch made with vine charcoal">
+  <img class="portrait" src="images/IMG_1012.jpg" alt="Sketch made with vine charcoal">
+    </a>
+    <a href="images/IMG_1013.jpg" data-lightbox="gallery" data-caption="Self portrait made with oil and chalk pastel">
+  <img class="portrait" src="images/IMG_1013.jpg" alt="Self portrait made with oil and chalk pastel">
+    </a>
+    <a href="images/IMG_1014.jpg" data-lightbox="gallery"data-caption="Ocean painting made with watercolor">
+  <img class="portrait" src="images/IMG_1014.jpg" alt="Ocean painting made with watercolor">
+    </a>
+    <a href="images/IMG_1015.jpg" data-lightbox="gallery" data-caption="My house made with acyrlic paint">
+  <img class="portrait" src="images/IMG_1015.jpg" alt="My house made with acyrlic paint">
+    </a>
+    <a href="images/IMG_1016.jpg" data-lightbox="gallery" data-caption="A door made with acyrlic paint"  >
+  <img class="portrait" src="images/IMG_1016.jpg" alt="A door made with acyrlic paint">
+    </a>
+
+    </section>
    
 
-    </main>
+</main>
     <footer>
     <p>© Hally Levine <span id="year"></span> </p>
     </footer>
 <script>
   document.querySelector("#year").innerHTML = new Date().getFullYear();
 </script>
+<script src="dist/lightbox3.min.js"></script>
 </body>
 </html>
 
