@@ -7,6 +7,7 @@
     <meta name="description" content="Learn about Hally Levine!">
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="dist/lightbox3.css">
 
 </head>
 <body>
@@ -49,11 +50,19 @@
         <li>Heauristic Evaluaton - used AI tools to evaluate my app as well</li>
         <li>Refine - edited my prototype based on the tests and evaluations</li>
     </ol> 
-    <p><img src="images/IMG_1050.png" alt="low fidelity wireframe sketches"></p>
-    <p><img src="images/lowfisketches.png" alt="low fidelity sketches using Figma"></p>
-    <p><img src="images/hifisketches.png" alt="high fidelity sketches using Figma"></p>
+    <section class="other-gallery">
+    <a href="images/IMG_1050.png" data-lightbox="gallery" data-caption="Low fidelity wireframe sketches" >
+    <img class="landscape" src="images/IMG_1050.png" alt="low fidelity wireframe sketches">
+    </a>
+    <a href="images/lowfisketches.png" data-lightbox="gallery" data-caption="Low fidelity sketches using Figma" >
+    <img class="landscape" src="images/lowfisketches.png" alt="Low fidelity sketches using Figma">
+    </a>
+    <a href="images/hifisketches.png" data-lightbox="gallery" data-caption="High fidelity sketches using Figma" >
+    <img class="landscape" src="images/hifisketches.png" alt="high fidelity sketches using Figma">
+    </a>
+    </section>
 
-    <p> <a href-="https://www.figma.com/proto/kOsCZD6THggPItswPbrNXV/Assignments?node-id=145-4576&p=f&t=t2kkTljxy098AJyt-1&scaling=min-zoom&content-scaling=fixed&page-id=145%3A4566&starting-point-node-id=145%3A4576">View prototype</a></p>
+    <p> <a href="https://www.figma.com/proto/kOsCZD6THggPItswPbrNXV/Assignments?node-id=145-4576&p=f&t=t2kkTljxy098AJyt-1&scaling=min-zoom&content-scaling=fixed&page-id=145%3A4566&starting-point-node-id=145%3A4576">View prototype</a></p>
     </div>
 
   </article>
@@ -90,12 +99,11 @@
 </div>
 </section>
 
-</div>
-</section> 
+ 
 
-<sectoion>
+<section>
     <p>More to come soon!</p>
-</sectoion>
+</section>
 
 </main>
 <footer> 
@@ -104,6 +112,6 @@
 <script>
   document.querySelector("#year").innerHTML = new Date().getFullYear();
 </script>
-    
+ <script src="dist/lightbox3.min.js"></script>   
 </body>
 </html>

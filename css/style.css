@@ -1,9 +1,152 @@
 
 body{ 
-  background-image: linear-gradient(to bottom, #f9e2f2, rgb(250, 163, 204));
+  background-image: linear-gradient(to bottom, #f9e2f2, rgb(250, 163, 204)); 
+  font-family:Georgia, 'Times New Roman', Times, serif; 
+  font-size: 1.2rem; 
+  line-height: 1.5; 
+  color: #000000; 
+  margin: auto; 
+} 
+
+h1{ 
+  font-size: 1.6rem; 
+  font-weight: bold; 
+  line-height: 1.2;  
+  margin-top: 1rem; 
+  margin-bottom: 1rem;
+} 
+
+a{ 
+  color: #362ca8; 
 }
 
 
+.skip-link{
+  position: absolute;  
+  top: -10000px;
+  color: #ffffff;  
+  font-size: 18px; 
+}
+
+.skip-link:focus{
+    top: 1rem;
+} 
+
+header a:focus, 
+footer a:focus{ 
+  outline-color: #ffffff; 
+}
+
+header{
+  display: grid; 
+  grid-template-columns: 20% 80%; 
+  align-items: center; 
+  gap: 1rem; 
+  padding: 2rem;  
+  background-color: #9f448a; 
+  border-radius: 5px; 
+
+} 
+header a { 
+  color: #ffffff;  
+  text-decoration: none; 
+  font-size: 1.8rem;  
+} 
+
+
+header nav {
+  grid-column: 2; 
+  grid-row: 1; 
+  border-radius: 5px; 
+  background-color: #59224c;
+}
+
+
+nav ul {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+  list-style: none;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1{ 
+  text-align: left; 
+  font-size: 2rem;
+  max-width: 15rem;
+  color: #ffffff; 
+} 
+
+nav a.active{
+  color: #fff8fd; 
+  background-color:#ff007b;
+  border: solid 2rem #ff007b;;   
+  border-radius: 10%; 
+  text-decoration: underline; 
+  font-weight: bold; 
+} 
+
+main{
+  width: 100%; 
+}
+
+.hero{
+  display: grid; 
+  grid-template-columns: 50% 46%; 
+  align-items: center; 
+  padding: 2rem; 
+  gap: 2rem; 
+}
+
+.hero img{
+  width: 100%; 
+  height: auto;
+  border-radius: 10%; 
+}
+
+.hero h2{ 
+  font-size: 4rem;
+  font-weight: bold; 
+}
+
+.hero h3{
+  margin-top: 2rem; 
+  font-size: 1.5rem;
+}
+
+.contacts{
+  display: flex; 
+  gap: 1rem; 
+}
+.card-grid{
+  display: grid; 
+  grid-template-columns:48% 48%;
+  gap: 2%; 
+  padding: 2%; 
+} 
+
+.card-grid article{
+  border: 2px solid; 
+  border-radius: 5px;  
+  padding: 1rem; 
+  background-color:#fff8fd; 
+}
+
+.other-gallery img{
+  width: 100%; 
+  height: auto;
+}
+
+.other-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%; 
+}
+
+.other-gallery a {
+  width: 32%;  
+}
 
 
 
@@ -47,17 +190,25 @@ body{
   opacity: .9;
 }
 
-/* used inspect element on Lightbox3 and copied the code it had */
+/* used inspect element on Lightbox3 and copied the code it had + added features of my own */
 .mixed-gallery {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px; 
+    gap: 1%; 
+    padding: 2%; 
+    justify-content: center; 
 }
 
 .landscape{
-  width:200px; 
+  width:30rem;
+  border-radius: 5px;  
 }
 
 .portrait{
-  width: 100px
+  width: 20rem;
+  border-radius: 5px; 
+}
+
+.mixed-gallery img{
+  object-fit: cover; 
 }
