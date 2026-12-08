@@ -14,7 +14,19 @@ h1{
   line-height: 1.2;  
   margin-top: 1rem; 
   margin-bottom: 1rem;
-} 
+  animation: my_animation 1s ease; 
+}  
+/* used this youtube video for guidance - https://www.youtube.com/watch?v=RyF8rzeYkgQ */
+@keyframes my_animation{
+  0%{
+    transform: translateX(-1000px)
+  }
+  100%{
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
 
 a{ 
   color: #362ca8; 
@@ -274,12 +286,12 @@ section > p{
 
 .landscape{
   width:30rem;
-  border-radius: 5px;  
+  border-radius: 5%;  
 }
 
 .portrait{
   width: 20rem;
-  border-radius: 5px; 
+  border-radius: 5%; 
 }
 
 .mixed-gallery img{
