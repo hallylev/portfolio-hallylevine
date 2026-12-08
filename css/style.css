@@ -78,6 +78,11 @@ header h1{
   color: #ffffff; 
 } 
 
+nav li:hover{
+  background-color: #f9e2f2; 
+  color:#000000;
+}
+
 nav a.active{
   color: #fff8fd; 
   background-color:#ff007b;
@@ -85,11 +90,8 @@ nav a.active{
   border-radius: 10%; 
   text-decoration: underline; 
   font-weight: bold; 
-} 
+}  
 
-main{
-  width: 100%; 
-}
 
 .hero{
   display: grid; 
@@ -103,6 +105,10 @@ main{
   width: 100%; 
   height: auto;
   border-radius: 10%; 
+} 
+
+.hero img:hover{
+  
 }
 
 .hero h2{ 
@@ -123,8 +129,13 @@ main{
   display: grid; 
   grid-template-columns:48% 48%;
   gap: 2%; 
-  padding: 2%; 
+  padding: 2%;  
+  margin-bottom: 2%; 
 } 
+
+section > p{
+  margin: 2%; 
+}
 
 .card-grid article{
   border: 2px solid; 
@@ -211,4 +222,14 @@ main{
 
 .mixed-gallery img{
   object-fit: cover; 
-}
+}  
+
+/* reduced motion media querey */
+@media screen and (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+} 
+
