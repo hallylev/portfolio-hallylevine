@@ -5,7 +5,7 @@ body{
   font-size: 1.2rem; 
   line-height: 1.5; 
   color: #000000; 
-  margin: auto; 
+  margin: 0; 
 } 
 
 h1{ 
@@ -237,51 +237,55 @@ section > p{
 
 
 /* watched this to figure out how to do the below code - https://www.youtube.com/watch?v=tF3RE5CGt9U&t=32s */
-.screen-container {
+.image-wrapper {
   position: relative;
-  width: auto;
-  height: auto;
   overflow: hidden;
+  width: auto; 
+  height: auto; 
 }
 
-.screen-container img {
-  width: 100%;
-  height: 100%;
+.image-wrapper img {
   object-fit: cover;
   display: block;
+  width: 100%; 
+  width: 100%; 
 }
 
-.hover-screen {
+.image-wrapper .content {
   position: absolute;
   inset: 0; 
   background-color: #dcdada;
-  display: flex;
+  display: flex; 
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 20px;
   text-align: center;
+  padding: 1rem; 
   opacity: 0;
-  transition: opacity 0.3s ease;
+  transition: 0.3s ease;
 }
-.hover-screen a{
-    color: #000000; 
-    opacity: 1;
-    font-size: 2.5rem; 
+.content a{
+  color: #000000; 
+  opacity: 1;
+  font-size: 1.5rem; 
 
 }
 
-.screen-container:hover .hover-screen {
+.image-wrapper:hover .content {
   opacity: .9;
+} 
+
+.image-wrapper:hover img.blur{
+  filter: blur(5px);
 }
 
 /* used inspect element on Lightbox3 and copied the code it had + added features of my own */
 .mixed-gallery {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1%; 
-    padding: 2%; 
-    justify-content: center; 
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1%; 
+  padding: 2%; 
+  justify-content: center; 
 }
 
 .landscape{
