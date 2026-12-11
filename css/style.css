@@ -111,8 +111,19 @@ header h1{
   text-align: center;  
   margin: 0;
   font-size: 4rem;
-  font-weight: bold;
+  font-weight: bold; 
+  animation: name 1s ease; 
 } 
+
+@keyframes name {
+  0%{
+    transform: translateY(1000px)
+  }
+  100%{
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
 
 .hero div:nth-child(3){
   grid-column: 1;  
@@ -230,11 +241,43 @@ section > p{
   margin: 2%; 
 }
 
-.card-grid article{
-  border: 2px solid; 
+/* youtube video - https://www.youtube.com/watch?v=PMGCOVfK-8s&list=PL4-IK0AVhVjP5iRPyoF1pKwX-7sEOwty4&index=1 */
+.card-grid article{ 
+  position: relative; 
+  border: 2px solid #59224c; 
   border-radius: 5px;  
   padding: 1rem; 
   background-color:#fff8fd; 
+} 
+
+.card-grid article::before, 
+.card-grid article::after{
+  content: ''; 
+  position: absolute; 
+  top: 0; 
+  right: 0; 
+  left:0; 
+  bottom: 0; 
+  background: #59224c; 
+  z-index: -1;  
+} 
+
+
+.card-grid article:hover::after{
+  z-index: -2; 
+  animation: pulse 1s; 
+}
+
+@keyframes pulse {
+  0%{
+    transform: scale(1); 
+    opacity: .75;  
+  }
+
+  100%{
+    transform: scale(1.2);
+    opacity: 0;
+  }
 }
 
 .other-gallery img{
@@ -268,7 +311,7 @@ section > p{
   object-fit: cover;
   display: block;
   width: 100%; 
-  border: solid 3px;
+  border: solid 3px #59224c;
 }
 
 .image-wrapper .content {
@@ -322,12 +365,11 @@ section > p{
   object-fit: cover; 
 }  
 
-/* reduced motion media querey */
+/* reduced motion media querey https://www.youtube.com/watch?v=MwUMnh1WCX4 */
 @media screen and (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
-    animation: none !important;
-    scroll-behavior: auto !important;
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important ;
   }
 } 
 
